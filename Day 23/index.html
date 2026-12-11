@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            height: 300px;
+            width: 300px;
+            background-color: lightcoral;
+        }
+
+        #form{
+            border: 2px solid gray;
+            padding: 2rem;
+            border-radius: 1rem;
+            width: 180px;
+        }
+        input{
+            margin: 10px 0;
+            height: 30px;
+            border-radius: 5px;
+            /* outline: none; */
+        }
+        button{
+            padding: 8px 14px;
+            border-radius: 4px;
+            background-color: lightgreen;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- mouse event  -->
+    <!-- left click  -->
+    <!-- <div class="box" onclick="boxEvent()"></div> -->
+    <!-- right click -->
+    <!-- <div class="box" oncontextmenu="boxEvent()"></div>   -->
+    <!-- double click  -->
+    <!-- <div class="box" ondblclick="boxEvent()"></div>   -->
+
+    <!-- <div class="box" onmousedown="boxEvent()"></div>   -->
+    <!-- <div class="box" onmouseup="boxEvent()"></div>   -->
+    <!-- <div class="box" onmouseenter="boxEvent()"></div>   -->
+    <!-- <div class="box" onmouseleave="boxEvent()"></div>   -->
+    <!-- <div class="box" onmousemove="boxEvent()"></div>   -->
+    <!-- <div class="box" onmouseout="boxEvent()"></div>   -->
+    <!-- <div class="box" onmouseover="boxEvent()"></div>   -->
+    <!-- <div class="box" onmousewheel="boxEvent()"></div>   -->
+
+
+    <!-- keyboard event  -->
+
+    <form action="" id="form">
+        <label for="username">Username</label><br>
+        <input type="text" id="username" onkeydown="alert(this.value)" placeholder="Enter your username"> <br>
+        <label for="email">Email</label> <br>
+        <input type="text" id="email" onkeyup="alert(this.value)" placeholder="Enter your email"> <br>
+        <label for="password">Password</label><br>
+        <input type="text" id="password" onkeypress="alert(this.value)" placeholder="Enter your password"> <br>
+
+        <button>Submit</button>
+
+    </form>
+
+
+    <script>
+        function boxEvent() {
+            alert("Event is activated.")
+        }
+
+
+    </script>
+
+</body>
+
+</html>
