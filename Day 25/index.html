@@ -48,6 +48,66 @@
         }
         deleteSingleProduct()
 
+
+
+        // add product 
+
+       async function addProduct(){
+            try{
+                let result = await axios.post(
+                    'https://dummyjson.com/products/add',
+                    {
+                        title: "Mouse",
+                        description:"Best gaming mouse",
+                        price: 2500
+                    }
+                )
+
+            }catch(error){
+                console.log(error)
+            }
+        }
+        addProduct()
+
+
+
+        // patch single data 
+          async function patchSingleProduct(){
+                try{    
+                   let result = await axios.patch(
+                    "https://dummyjson.com/products/1",
+                    {
+                        title: "Apple",
+                        description: "Best fresh apple from Nepal",
+                        price: 600,
+                        stock: 500,
+                    }
+                );
+                    console.log(result.data.products)
+                }catch(error){
+                    console.log("Error fetching data:", error);
+                }            
+        }
+        patchSingleProduct()
+
+        // put data 
+          async function putSingleProduct(){
+                try{    
+                   let result = await axios.put("https://dummyjson.com/products/1",
+                     {
+                        title: "Apple",
+                        description: "Best fresh apple from Nepal",
+                        price: 600,
+                        stock: 500,
+                    }
+                   );
+                    console.log(result.data.products)
+                }catch(error){
+                    console.log("Error fetching data:", error);
+                }            
+        }
+        putSingleProduct()
+
     </script>
     
 </body>
